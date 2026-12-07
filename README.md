@@ -67,7 +67,7 @@ terraform destroy
 
 Terraform destroyed both resources (`Destroy complete! Resources: 2 destroyed.`). `docker ps -a` afterwards showed no containers.
 
-![Terraform destroy](screenshots/terraform-destroy.png)
+![Terraform destroy](screenshots/terraform destroy.png)
 
 I used `terraform destroy` rather than `docker rm` because Terraform owns these resources, so its state stays in sync with what actually exists.
 
