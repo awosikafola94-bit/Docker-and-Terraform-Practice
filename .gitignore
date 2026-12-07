@@ -2,6 +2,3 @@
 *.tfstate
 *.tfstate.*
 .terraform.lock.hcl
-
-Dockerfile
-main.tf
